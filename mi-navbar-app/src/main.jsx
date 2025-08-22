@@ -1,3 +1,5 @@
+{/* este importa react y reactDOM inyecta app a html */}
+
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'

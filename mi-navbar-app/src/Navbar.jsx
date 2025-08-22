@@ -1,3 +1,9 @@
+
+{/* Importa useState de React para manejar si el menú está abierto o cerrado en pantallas pequeñas 
+  con: const [menuAbierto, setMenuAbierto] = useState(false);
+*/}
+
+import logo from './assets/logo.png';
 import { useState } from 'react';
 
 function Navbar() {
@@ -12,8 +18,9 @@ function Navbar() {
       <div className="flex justify-between items-center">
         
         {/* Logo "Mi App" */}
-        <div className="text-xl font-bold">
+        <div className="flex items-center gap-2 text-xl font-bold">
           Mi App
+          <img src={logo} alt="Logo" className="w-8 h-8" />
         </div>
 
         {/* Enlaces para pantallas grandes */}

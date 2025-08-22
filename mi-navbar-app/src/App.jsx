@@ -1,3 +1,5 @@
+{/*Importa el componente <Navbar />. */}
+
 import Navbar from './Navbar';
 
 function App() {
@@ -6,10 +8,10 @@ function App() {
       <Navbar />
       <div className="p-8 text-center">
         <h1 className="text-4xl font-bold text-gray-900 mb-4">
-          Bienvenido a Mi App
+          Bienvenido a Mi tarea react
         </h1>
         <p className="text-gray-600 text-lg">
-          Aquí inicia tu contenido principal.
+          diseñado en react por ivan Yate.
         </p>
       </div>
     </div>
